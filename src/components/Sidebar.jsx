@@ -16,11 +16,13 @@ import {
   Layers,
 } from "lucide-react";
 import user from "../assets/ByeWind.png";
+import { useNavigate } from "react-router-dom";
 
 const Sidebar = () => {
   const { leftMenuToggle, darkMode } = useSelector((state) => state.dashboard);
   const [openDashboard, setOpenDashboard] = useState(true);
   const [openUserProfile, setOpenUserProfile] = useState(false);
+  const navigate = useNavigate();
 
   return (
     <aside
@@ -68,21 +70,33 @@ const Sidebar = () => {
         <ul className="space-y-1">
           <li
             className={`flex items-center justify-between px-3 py-2 rounded-md cursor-pointer ${
-              openDashboard ? "bg-gray-100" : "border-l-2 border-white hover:bg-gray-100 hover:border-black hover:border-l-2"
+              openDashboard
+                ? "bg-gray-100"
+                : "border-l-2 border-white hover:bg-gray-100 hover:border-black hover:border-l-2"
             }`}
-            onClick={() => setOpenDashboard(!openDashboard)}
           >
-            <div className="flex items-center gap-3">
+            <div
+              className="flex items-center gap-3 flex-1"
+              onClick={() => navigate("/default")} // ← navigate
+            >
               <LayoutDashboard size={16} />
               {leftMenuToggle && <span className="text-sm">Default</span>}
             </div>
-            {leftMenuToggle &&
-              (openDashboard ? (
-                <ChevronDown size={14} className="text-gray-400" />
-              ) : (
-                <ChevronRight size={14} className="text-gray-400" />
-              ))}
+
+            {leftMenuToggle && (
+              <button
+                onClick={() => setOpenDashboard(!openDashboard)}
+                className="ml-2 text-gray-400"
+              >
+                {openDashboard ? (
+                  <ChevronDown size={14} />
+                ) : (
+                  <ChevronRight size={14} />
+                )}
+              </button>
+            )}
           </li>
+
           {/* sub-menu */}
           {openDashboard && leftMenuToggle && (
             <ul className="ml-8 space-y-1">
@@ -106,7 +120,9 @@ const Sidebar = () => {
         <ul className="space-y-1">
           <li
             className={`flex items-center justify-between px-3 py-2 rounded-md cursor-pointer ${
-              openUserProfile ? "bg-gray-100" : "border-l-2 border-white hover:bg-gray-100 hover:border-black hover:border-l-2"
+              openUserProfile
+                ? "bg-gray-100"
+                : "border-l-2 border-white hover:bg-gray-100 hover:border-black hover:border-l-2"
             }`}
             onClick={() => setOpenUserProfile(!openUserProfile)}
           >

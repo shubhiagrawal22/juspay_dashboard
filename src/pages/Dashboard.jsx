@@ -43,10 +43,8 @@ const Dashboard = () => {
     //   </div>
     // </div>
      <div className="flex">
-      {/* Sidebar */}
       <Sidebar />
 
-      {/* Main Content */}
       <div
         className={`flex-1 transition-all duration-300 ${
           leftMenuToggle ? "ml-0" : "ml-0"
