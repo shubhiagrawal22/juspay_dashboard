@@ -39,7 +39,7 @@ Assets – user avatars live in /src/assets so swapping them out is trivial.
 **DEPLOYED**
 Live Demo
 Deployed on Vercel here:
-👉 https://juspay-dashboard-aoc9puzj4-shubhiagrawal22s-projects.vercel.app/
+👉 https://juspay-dashboard-1zi8ssfem-shubhiagrawal22s-projects.vercel.app/
 
 
 **REQUISITES**
