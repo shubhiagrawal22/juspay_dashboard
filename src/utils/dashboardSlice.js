@@ -1,22 +1,26 @@
 import { createSlice } from '@reduxjs/toolkit'
 
 const initialState = {
-  customers: 3781,
-  orders: 1219,
-  revenue: 695,
-  growth: 30.1,
+  darkMode: false,
+  leftMenuToggle: false,
+  notificationToggle: false,
 }
 
 const dashboardSlice = createSlice({
   name: 'dashboard',
   initialState,
   reducers: {
-    setCustomers(state, action){
-      state.customers = action.payload
+    toggleDarkMode: (state) => {
+      state.darkMode = !state.darkMode;
     },
-    // add other reducers
+    toggleLeftMenu: (state) => {
+      state.leftMenuToggle = !state.leftMenuToggle;
+    },
+    toggleNotification: (state) => {
+      state.notificationToggle = !state.notificationToggle;
+    },
   }
 })
 
-export const { setCustomers } = dashboardSlice.actions
+export const { toggleDarkMode, toggleLeftMenu, toggleNotification } = dashboardSlice.actions
 export default dashboardSlice.reducer
