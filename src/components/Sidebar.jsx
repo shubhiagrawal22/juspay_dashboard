@@ -29,15 +29,15 @@ const Sidebar = () => {
       className={`h-screen transition-all duration-300 ${
         leftMenuToggle ? "w-64" : "w-14"
       } ${
-        darkMode ? "bg-gray-900 text-white" : "bg-white text-gray-900"
-      } border-r border-[#1C1C1C1A]`}
+        darkMode ? "bg-gray-900 text-white border-white" : "bg-white text-gray-900 border-[#1C1C1C1A]"
+      } border-r `}
     >
       {/* top section */}
       <div className="flex items-center justify-between p-4">
         <div className="flex items-center space-x-2">
           <img src={user} alt="" className="mr-3" />
           {leftMenuToggle && (
-            <span className="font-inter text-sm text-black font-semibold">
+            <span className={`font-inter text-sm  font-semibold ${darkMode ? "text-white" : "text-black"}`}>
               ByeWind
             </span>
           )}
@@ -50,7 +50,7 @@ const Sidebar = () => {
           {leftMenuToggle ? "Favorites" : <BookHeart size={14} />}
         </div>
         <ul className="space-y-1">
-          <li className="flex items-center gap-3 px-3 py-2 rounded-md border-l-2 border-white hover:bg-gray-100 hover:border-black hover:border-l-2 hover:border-black hover:border-l-2 cursor-pointer">
+          <li className="flex items-center gap-3 px-3 py-2 rounded-md border-l-2 border-white hover:bg-gray-100 hover:border-black hover:border-l-2 cursor-pointer">
             <span className="text-xl text-[#1C1C1C66]">•</span>
             {leftMenuToggle && (
               <span className="text-sm font-normal">Overview</span>

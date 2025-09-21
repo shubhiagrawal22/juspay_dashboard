@@ -4,9 +4,50 @@ This template provides a minimal setup to get React working in Vite with HMR and
 
 Currently, two official plugins are available:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+# React Admin Dashboard
 
-## Expanding the ESLint configuration
+A clean admin dashboard built with **React**, **React Router** and **TailwindCSS**.  
+It includes a collapsible sidebar, pages routing, and a data table with avatars & status chips.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🚀 Getting Started (run locally)
+
+1. **Clone the repo**
+
+   ```bash
+   git clone https://github.com/yourusername/yourproject.git
+   cd yourproject
+
+2. **Install dependencies**
+
+npm install
+# or
+yarn
+2. **Run Project**
+
+npm run dev
+# or
+yarn dev
+
+**DESIGN FEATURES**
+Sidebar toggle – built with Redux state so it can be opened/closed from anywhere.
+Routing – uses react-router-dom with a very simple config to keep it easy to extend.
+Table component – stripped down, uses Tailwind for styling and lucide-react icons for small touches.
+Assets – user avatars live in /src/assets so swapping them out is trivial.
+
+**DEPLOYED**
+Live Demo
+Deployed on Vercel here:
+👉 https://juspay-dashboard-aoc9puzj4-shubhiagrawal22s-projects.vercel.app/
+
+
+**REQUISITES**
+Built With
+
+React 18
+Vite
+Tailwind CSS
+React Router DOM
+Lucide React icons
+Redux Toolkit (for sidebar/dark mode state)

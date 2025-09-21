@@ -12,37 +12,10 @@ import Notifications from "../components/Notifications";
 
 const Dashboard = () => {
 
-  const { leftMenuToggle } = useSelector((state) => state.dashboard);
+  const { leftMenuToggle, darkMode } = useSelector((state) => state.dashboard);
 
   return (
-    // <div>
-    //   <Navbar />
-    //   <div className="flex flex-wrap w-full mb-8">
-    //     <div className="lg:w-1/2 sm:w-full p-4">
-    //       <RevenueCards />
-    //     </div>
-    //     <div className="lg:w-1/2 sm:w-full p-4">
-    //       <RevenueChart />
-    //     </div>
-    //   </div>
-    //   <div className="flex flex-wrap w-full mb-2">
-    //     <div className="lg:w-3/4 sm:w-full p-4">
-    //       <RevenueLineChart />
-    //     </div>
-    //     <div className="lg:w-1/4 sm:w-full p-4">
-    //       <RevenueByLocation />
-    //     </div>
-    //   </div>
-    //   <div className="flex flex-wrap w-full mb-2">
-    //     <div className="lg:w-3/4 sm:w-full p-4">
-    //       <TopProductTable />
-    //     </div>
-    //     <div className="lg:w-1/4 sm:w-full p-4">
-    //       <ProductSales />
-    //     </div>
-    //   </div>
-    // </div>
-     <div className="flex">
+     <div className={`flex ${darkMode ? "bg-gray-900" : "bg-white"}`}>
       <Sidebar />
 
       <div
